@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的选书单</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 顶部导航栏 -->
+  <nav class="navbar">
+    <h1 class="navbar-title">我的选书单</h1>
+    <div class="search-box">
+      <input type="text" id="search-input" placeholder="搜索书名、作者、出版社、分类...">
+    </div>
+  </nav>
+
+  <!-- 主内容区 -->
+  <main class="main-container">
+    <!-- 侧边筛选栏 -->
+    <aside class="sidebar">
+      <div class="filter-section">
+        <h3 class="filter-title">书籍分类</h3>
+        <ul class="filter-list">
+          <li class="active">全部</li>
+          <li>小说</li>
+          <li>科技</li>
+          <li>历史</li>
+          <li>文学</li>
+          <li>传记</li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- 书籍卡片列表 -->
+    <section class="book-list" id="book-list">
+      <!-- 书籍卡片由 JS 动态渲染 -->
+    </section>
+  </main>
+
+  <!-- 详情弹窗 -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal">
+      <div class="modal-header">
+        <img class="modal-cover" id="modal-cover" src="" alt="">
+        <div class="modal-title-wrap">
+          <h2 class="modal-title" id="modal-title"></h2>
+          <p class="modal-author" id="modal-author"></p>
+          <p class="modal-rating" id="modal-rating"></p>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-section">
+          <p class="modal-section-title">分类</p>
+          <p class="modal-section-content" id="modal-category"></p>
+        </div>
+        <div class="modal-section">
+          <p class="modal-section-title">出版社</p>
+          <p class="modal-section-content" id="modal-publisher"></p>
+        </div>
+        <div class="modal-section">
+          <p class="modal-section-title">出版年份</p>
+          <p class="modal-section-content" id="modal-year"></p>
+        </div>
+        <div class="modal-section">
+          <p class="modal-section-title">简介</p>
+          <p class="modal-section-content" id="modal-intro"></p>
+        </div>
+      </div>
+      <button class="modal-close" id="modal-close">×</button>
+    </div>
+  </div>
+
+  <!-- 底部 -->
+  <footer class="footer">
+    <p>© 2026 我的选书单 · 仅供学习交流使用</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
